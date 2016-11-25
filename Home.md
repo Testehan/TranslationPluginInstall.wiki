@@ -4,6 +4,8 @@ Every now and then a developer has to work on a code base that is in a language 
 
 The Source Code Translation plugin for Eclipse tries to help such developers, by providing a popup with the translated words, when hovering the mouse over them. 
 
+[![printScreen.jpg](https://s4.postimg.org/i92vayfq5/print_Screen.jpg)](https://postimg.org/image/hwbh4rxg9/)
+
 ## Setting up the plugin
 1.Install the plugin
 
