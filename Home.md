@@ -1,6 +1,6 @@
 # Welcome to the Source Code Translation plugin for Eclipse wiki!
 
-Every now and then a developer has to work on a code base that is in a language that is unknown to him. In this case, he would need to copy variable, class, method names and comments to Google Translate to see what they actually mean.
+Every now and then a developer has to work on a code base that is in a language that is unknown to him. In this case, he would need to copy variable, class, method names to Google Translate to see what they actually mean.
 
 The Source Code Translation plugin for Eclipse tries to help such developers, by providing a popup with the translated words, when hovering the mouse over them. 
 
